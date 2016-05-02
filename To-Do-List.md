@@ -1,0 +1,6 @@
+- [ ] Double click title bar to max or restore window
+- [ ] Use a better editor
+- [ ] Position cursor on link after inset an image
+- [ ] Fix command+z bug
+- [ ] Set index of menu to make tab key work
+- [ ] Show default post date
