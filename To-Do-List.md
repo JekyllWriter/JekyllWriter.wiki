@@ -4,3 +4,5 @@
 - [ ] Fix command+z bug
 - [ ] Set index of menu to make tab key work
 - [x] Show default post date
+- [x] Enable HTTP2 for *.jekyllwriter.com
+- [ ] Domain configuration for site
